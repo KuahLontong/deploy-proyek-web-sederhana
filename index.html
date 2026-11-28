@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery Author</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #a2a2a2;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #606561;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+    }
+
+    .nav-container {
+      margin: 20px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .nav-button {
+      background-color: #000000;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 5px;
+    }
+
+    .author-name {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .image-container img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .image-container {
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Ayo Belajar AJAX</header>
+
+  <div class="nav-container">
+    <button class="nav-button" id="prevBtn">&lt;&lt;</button>
+    <div class="author-name" id="authorName">Memuat...</div>
+    <button class="nav-button" id="nextBtn">&gt;&gt;</button>
+  </div>
+
+  <div class="image-container">
+    <img id="authorImage" src="" alt="Author Image">
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
